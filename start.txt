@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.patang/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.patang/.MainActivity
+TotalTime: 2443
+WaitTime: 2456
+Complete
