@@ -109,3 +109,7 @@ h1, h2, h3 { font-weight: 800; }
 .kite-card small.flying { color: var(--good); font-weight: 800; }
 .kite-card.locked img { filter: saturate(0.35) brightness(1.05); opacity: 0.75; }
 .kite-card.chosen { outline: 3px solid var(--accent); }
+/* menu buttons side by side on one line: let them share the width, and drop their icons on narrow phones */
+.row > .btn.wide { flex: 1 1 0; min-width: 0; padding: 0 8px; }
+@media (max-width: 400px) { .row > .btn.wide > span:first-child:has(> svg) { display: none; } .row:has(> .btn.wide) { gap: 8px; } }
+.row.stats { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 14px; row-gap: 2px; } .row.stats > span { white-space: nowrap; }
